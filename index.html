@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FocusNotes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 FocusNotes</h1>
+    
+    <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+
+    <div class="buttons">
+      <button onclick="processNote()">Process Note</button>
+      <button onclick="findVideos()">🔍 Find Videos</button>
+      <button onclick="addCalendarLinkButton()">➕ Add to Google Calendar</button>
+    </div>
+
+    <!-- Smart Notes Section -->
+    <div id="smartOutput" class="output"></div>
+
+    <!-- Saved Notes Section -->
+    <div id="savedOutput" class="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
